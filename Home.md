@@ -1,0 +1,1 @@
+[Lockenstab Test](https://lockenstab-vergleich.de/) und Vergleich auf https://lockenstab-vergleich.de
